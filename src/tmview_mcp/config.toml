@@ -1,0 +1,27 @@
+coverage = "EUIPO and the national and regional IP offices of the EU. Offices outside the EU are not searched, and international registrations held by WIPO may be missing. Some old national marks are filed under Nice class 0, so a search by class can miss them. No results here does not prove that a name is free."
+instructions = "Searches registered and pending trade marks in the official EUIPO TMview API. To check a name, search it with name_match=similar and again with name_match=contains, in the Nice classes and countries that matter. Report what was found and what was not searched. Never declare a name free to use."
+timeout_seconds = 30
+token_expiry_margin_seconds = 60
+office_codes = [
+    "AD", "AE", "AF", "AG", "AI", "AL", "AM", "AN", "AO", "AP", "AR", "AT", "AU", "AW", "AZ", "BA", "BB", "BD",
+    "BE", "BF", "BG", "BH", "BI", "BJ", "BM", "BN", "BO", "BQ", "BR", "BS", "BT", "BV", "BW", "BX", "BY", "BZ",
+    "CA", "CD", "CF", "CG", "CH", "CI", "CK", "CL", "CM", "CN", "CO", "CR", "CU", "CV", "CW", "CY", "CZ", "DE",
+    "DJ", "DK", "DM", "DO", "DZ", "EA", "EC", "EE", "EG", "EH", "EM", "EP", "ER", "ES", "ET", "FI", "FJ", "FK",
+    "FO", "FR", "GA", "GB", "GC", "GD", "GE", "GG", "GH", "GI", "GL", "GM", "GN", "GQ", "GR", "GS", "GT", "GW",
+    "GY", "HK", "HN", "HR", "HT", "HU", "IB", "ID", "IE", "IL", "IM", "IN", "IQ", "IR", "IS", "IT", "JE", "JM",
+    "JO", "JP", "KE", "KG", "KH", "KI", "KM", "KN", "KP", "KR", "KW", "KY", "KZ", "LA", "LB", "LC", "LI", "LK",
+    "LR", "LS", "LT", "LU", "LV", "LY", "MA", "MC", "MD", "ME", "MG", "MK", "ML", "MM", "MN", "MO", "MP", "MR",
+    "MS", "MT", "MU", "MV", "MW", "MX", "MY", "MZ", "NA", "NE", "NG", "NI", "NL", "NO", "NP", "NR", "NZ", "OA",
+    "OM", "PA", "PE", "PG", "PH", "PK", "PL", "PT", "PW", "PY", "QA", "QZ", "RO", "RS", "RU", "RW", "SA", "SB",
+    "SC", "SD", "SE", "SG", "SH", "SI", "SK", "SL", "SM", "SN", "SO", "SR", "SS", "ST", "SV", "SX", "SY", "SZ",
+    "TC", "TD", "TG", "TH", "TJ", "TL", "TM", "TN", "TO", "TR", "TT", "TV", "TW", "TZ", "UA", "UG", "US", "UY",
+    "UZ", "VA", "VC", "VE", "VG", "VN", "VU", "WO", "WS", "XN", "YE", "ZA", "ZM", "ZW",
+]
+
+[environments.production]
+api_url = "https://api.euipo.europa.eu/tmview-search"
+token_url = "https://euipo.europa.eu/cas-server-webapp/oidc/accessToken"
+
+[environments.sandbox]
+api_url = "https://api-sandbox.euipo.europa.eu/tmview-search"
+token_url = "https://auth-sandbox.euipo.europa.eu/oidc/accessToken"
